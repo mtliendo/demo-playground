@@ -7,7 +7,6 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/focusOtter/auth0-api-gateway-otters
-liveUrl: https://auth0-api-gateway-otters.vercel.app
 timeToStandUp: 30–60 minutes
 auth0Requirements:
   - Regular Web Application with callback and logout URLs for the Next.js app

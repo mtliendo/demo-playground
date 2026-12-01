@@ -9,11 +9,10 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/mtliendo/party-animals
-liveUrl: https://party-animals-xi.vercel.app
 timeToStandUp: 30–45 minutes
 auth0Requirements:
   - Regular Web Application and a free Auth0 tenant
-  - Token Vault plus a GitHub connection if you run Motif mode (drawings posted as issues)
+  - 'Token Vault with the connected accounts your event uses: Google, GitHub, Box, or X/Twitter'
 otherRequirements:
   - Vercel project for the live app
   - 'Optional: the booth kit repo if you are standing this up for a room'
@@ -43,6 +42,8 @@ stack:
 ## experience
 
 Players join a room, play a card game, and watch scores land on a shared leaderboard. At some stops the same app family grows a **Motif** mode: an Excalidraw canvas where a Token Vault–backed agent posts the drawing to GitHub as an issue or a short video. The person in the room never pastes a GitHub token.
+
+Across event variants, Party Animals uses **Google, GitHub, Box, and X/Twitter** through Auth0 Token Vault. The provider depends on the event; the GitHub issue workflow shown in this repo doesn't require all four connections.
 
 That is the experience you are handing an SE — not “here is a repo,” but “here is the game the room will play in the next fifteen minutes.”
 

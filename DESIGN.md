@@ -184,7 +184,7 @@ Hard ceilings. If a page exceeds these, cut — don't shrink the type.
 | Home hero | Eyebrow + H1 + **one** sentence. No third paragraph. |
 | Catalog filters | **One row of topic chips.** No type toggle (the nav's Demos/Skills pages do that job), no search until >25 entries, no result count. |
 | Card | 4 elements (see above). |
-| Demo detail | **4 sections**: hero → experience (+architecture) → run it → related. Frontmatter fields group into these; they do not each get a heading. |
+| Demo detail | Hero → walkthrough and screenshots → overview (+architecture) → run it → resources and related. Frontmatter fields group into these; they do not each get a heading. |
 | Skill detail | **3 sections**: hero → install → stories. |
 
 Metadata that is not load-bearing (`seenAt`, `stack`, related repos) lives inline in a
@@ -195,7 +195,7 @@ destinations, and Submit. A "Catalog" link would duplicate the wordmark, and at 
 link pushes Submit off the viewport. Verified by harness, not by eye.
 
 **Actions are orange.** `--signal` fills the Repository button and the header's Submit. Repository
-is the one action every entry has, so it outranks Live demo (`--accent`). This overrides the
+is the one action every demo entry has. This overrides the
 gradient-only rule for orange in §2: orange is now the action color, still never a section fill.
 
 **Screenshots.** Demo cards and detail pages carry real screenshots of the running app, captured

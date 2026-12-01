@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { isTopic, type Topic } from "./topics";
-import type { CatalogItem, Demo, Presentation, Screenshot, Skill } from "./types";
+import type { CatalogItem, Demo, DemoResource, Presentation, Screenshot, Skill } from "./types";
 
 const CONTENT_ROOT = path.join(process.cwd(), "content");
 const SHOTS_ROOT = path.join(process.cwd(), "public", "shots");
@@ -59,6 +59,14 @@ function asTopics(value: unknown): Topic[] {
   return asStringArray(value).filter(isTopic);
 }
 
+function asResources(value: unknown): DemoResource[] {
+  if (!Array.isArray(value)) return [];
+  return value.filter((item): item is DemoResource =>
+    typeof item?.title === "string" && item.title.trim().length > 0 &&
+    typeof item.url === "string" && /^https?:\/\//i.test(item.url),
+  );
+}
+
 // `draft: true` hides an entry on the real production deploy while still
 // showing it in `next dev` and on Vercel preview deploys — lets a maintainer
 // stage unfinished content (no real deck/repo yet) for review before launch.
@@ -93,9 +101,8 @@ function parseDemo(slug: string, data: Record<string, unknown>, body: string): D
     topics: asTopics(data.topics),
     author: { name: String(author.name ?? "Unknown"), github: String(author.github ?? "") },
     repo: String(data.repo ?? ""),
-    liveUrl: data.liveUrl ? String(data.liveUrl) : undefined,
-    blogUrl: data.blogUrl ? String(data.blogUrl) : undefined,
-    videoUrl: data.videoUrl ? String(data.videoUrl) : undefined,
+    video: typeof data.video === "string" ? data.video : undefined,
+    resources: asResources(data.resources),
     timeToStandUp: String(data.timeToStandUp ?? "Unknown"),
     auth0Requirements: asStringArray(data.auth0Requirements),
     otherRequirements: asStringArray(data.otherRequirements),
@@ -223,7 +230,6 @@ export function getCatalogItems(): CatalogItem[] {
       topics: demo.topics,
       href: `/demos/${demo.slug}`,
       timeToStandUp: demo.timeToStandUp,
-      liveUrl: demo.liveUrl,
       thumbnail: demo.screenshots[0]?.src,
     }),
   );

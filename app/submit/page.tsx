@@ -11,7 +11,7 @@ const options = [
     template: "submit-demo.yml",
     kind: "Demo",
     title: "Runnable experience",
-    body: "Repo, live URL, Auth0 requirements, and docs/architecture.png.",
+    body: "Repo, walkthrough, screenshots, Auth0 requirements, and docs/architecture.png.",
   },
   {
     template: "submit-skill.yml",

@@ -16,10 +16,14 @@ Content is the source of truth:
 
 Add an entry by adding a file. Submit from the site goes to GitHub issue templates in `.github/ISSUE_TEMPLATE/`.
 
-Architecture diagrams live in each **source demo repo** at `docs/architecture.png`. Until a source repo has one on `main`, the demo page falls back to `public/architecture/<slug>.png`. This package ships `skills/showcase-architecture` to help draft them.
+Demo frontmatter uses `title`, `oneLiner` (the description), `author`, `topics`, and `repo`. Write the overview and getting-started instructions under the Markdown headings `## experience` and `## setup`. Add screenshots as numbered WebP files in `public/shots/<slug>/`.
+
+Set `video` to a YouTube, Vimeo, or direct MP4 HTTPS URL for a horizontal, roughly two-minute walkthrough of the working app and how to get started. Omit it to show the coming-soon slot. Put additional videos and blog posts in `resources`, a list of `{ title, url }` objects.
+
+Architecture diagrams live in each **source demo repo** on `main` at `docs/architecture.png` (or the path set in `architecture`). If that file is unavailable, the demo page falls back to `public/architecture/<slug>.png` or `<slug>.svg`. This package ships `skills/showcase-architecture` to help draft them.
 
 Set `NEXT_PUBLIC_GITHUB_REPO` (default `focusOtter/demo-playground`) so Submit links hit the right issue tracker.
 
 ## Analytics
 
-[@vercel/analytics](https://vercel.com/docs/analytics) is on every page. Outbound Live / Repo / Install clicks fire named events.
+[@vercel/analytics](https://vercel.com/docs/analytics) is on every page. Outbound Repo / Resource / Install clicks fire named events.

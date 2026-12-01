@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" role="img" aria-labelledby="title">
+  <title id="title">Phaser Tag Game architecture</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#a6adc8"/>
+    </marker>
+  </defs>
+  <rect width="960" height="530" fill="#141621"/>
+  <g fill="#242839" stroke="#555c79" stroke-width="2">
+    <rect x="48" y="100" width="240" height="114" rx="12"/>
+    <rect x="365" y="100" width="230" height="114" rx="12"/>
+    <rect x="48" y="366" width="240" height="114" rx="12"/>
+    <rect x="365" y="366" width="230" height="114" rx="12"/>
+    <rect x="682" y="366" width="230" height="114" rx="12"/>
+  </g>
+  <g fill="none" stroke="#a6adc8" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M288 157 H365"/>
+    <path d="M168 214 V366"/>
+    <path d="M288 423 H365"/>
+    <path d="M480 214 V366" marker-start="url(#arrow)"/>
+    <path d="M595 423 H682" marker-start="url(#arrow)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <g fill="#f5f5ff" font-size="24" font-weight="650">
+      <text x="480" y="56" font-size="30">Phaser Tag Game</text>
+      <text x="168" y="145">Host &amp; players</text>
+      <text x="480" y="145">Phaser client</text>
+      <text x="168" y="411">Auth0</text>
+      <text x="480" y="411">Colyseus server</text>
+      <text x="797" y="411">Auth0 FGA</text>
+    </g>
+    <g fill="#c0c6de" font-size="17">
+      <text x="168" y="178">Laptop arena · phone controls</text>
+      <text x="480" y="178">Renders the shared arena</text>
+      <text x="168" y="444">Universal Login and JWT</text>
+      <text x="480" y="444">Owns room and game state</text>
+      <text x="797" y="444">Evaluates tag permissions</text>
+      <text x="228" y="292">Sign in</text>
+      <text x="586" y="275">Inputs and rule updates</text>
+      <text x="573" y="302">Room state and scores</text>
+      <text x="326" y="402" font-size="14">JWKS</text>
+      <text x="638" y="402" font-size="14">Checks</text>
+      <text x="638" y="451" font-size="14">Tuples</text>
+    </g>
+  </g>
+</svg>

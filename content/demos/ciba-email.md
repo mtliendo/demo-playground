@@ -1,5 +1,5 @@
 ---
-title: CIBA Email
+title: Simple CIBA Example
 oneLiner: The smallest possible Auth0 CIBA-over-email loop — log in, type a binding message, approve from your inbox.
 topics:
   - ciba
@@ -8,7 +8,9 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/mtliendo/ciba-email
-liveUrl: https://ciba-email.vercel.app
+resources:
+  - title: I Gave My Bots Their Own Google Account
+    url: https://www.focusotter.com/articles/i-gave-my-bots-their-own-google-account
 timeToStandUp: 20–30 minutes
 auth0Requirements:
   - Confidential Regular Web Application (client secret)
@@ -50,4 +52,4 @@ Use this when someone says “show me CIBA” and you do not want to stand up in
 
 Leave the default Auth0 email provider for local demos. Customize **Branding → Email Templates → Asynchronous Approval** only if you are taking this near a customer screen.
 
-Pricing notes live in the repo README. You only need one paid tenant — reuse it for Hero Shield and Trip Planner.
+Pricing notes live in the repo README. You only need one paid tenant, which you can reuse for Hero Shield.

@@ -8,7 +8,6 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/focusOtter/google-token-vault
-liveUrl: https://google-token-vault.vercel.app
 timeToStandUp: 1–2 hours
 auth0Requirements:
   - Regular Web Application with Authorization Code, Refresh Token, and Token Vault grants
@@ -26,8 +25,6 @@ talkTrack:
   - This is interactive Connected Accounts consent, not CIBA or asynchronous approval.
 seenAt: []
 seeAlso:
-  - trip-planner
-  - aws-service-heroes
 architecture: docs/architecture.svg
 stack:
   - Next.js

@@ -31,5 +31,5 @@ slowly.
 ## Close
 
 Land on the reusable idea: agent identity needs the same out-of-band, human-verifiable step that
-high-value human transactions already require. Point to the Hero Shield and CIBA Email demos for
+high-value human transactions already require. Point to the Hero Shield and Simple CIBA Example demos for
 anyone who wants to run this themselves.
