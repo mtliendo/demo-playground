@@ -30,17 +30,20 @@ body:
     validations:
       required: true
   - type: input
-    id: liveUrl
+    id: video
     attributes:
-      label: Live demo URL (optional)
-  - type: input
-    id: blogUrl
+      label: Walkthrough video URL (optional)
+      description: A horizontal, roughly two-minute video showing the working app and how to get started. Use YouTube, Vimeo, or a direct HTTPS MP4.
+  - type: textarea
+    id: resources
     attributes:
-      label: Blog post URL (optional)
-  - type: input
-    id: videoUrl
+      label: More videos & blog posts (optional)
+      description: Provide a title and URL for each additional resource.
+  - type: textarea
+    id: screenshots
     attributes:
-      label: Video URL (optional)
+      label: Screenshots
+      description: Attach screenshots of the running app.
   - type: dropdown
     id: topics
     attributes:
@@ -89,7 +92,7 @@ body:
   - type: textarea
     id: experience
     attributes:
-      label: The experience
+      label: Overview
       description: What happens in the room or in the app.
     validations:
       required: true

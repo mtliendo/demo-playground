@@ -10,7 +10,6 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/mtliendo/insurance-demo-new
-liveUrl: https://insurance-demo-new.vercel.app
 timeToStandUp: 1–2 hours
 auth0Requirements:
   - Regular Web Application (client secret required — not a SPA)
@@ -41,7 +40,7 @@ stack:
 
 A conference-demo insurance desk. The audience joins through Universal Login. The host seats a CIBA board from verified joiners, then files a claim by talking to an AI agent (white 2006 Honda Pilot, Hulk-smashed). Confirming the claim starts CIBA email for each seated member — never the host, never the whole room. When yeses hit the threshold, Token Vault writes one event on the **host** Google Calendar.
 
-This is the stage script. If you only need to teach the grant, send people to CIBA Email first.
+This is the stage script. If you only need to teach the grant, start with [Simple CIBA Example](/demos/ciba-email).
 
 ## setup
 

@@ -129,13 +129,6 @@ function CatalogCard({ item }: { item: CatalogItem }) {
           {item.oneLiner}
         </p>
         <p className="mt-5 flex items-center gap-2 text-[13px] text-ink-faint">
-          {item.liveUrl ? (
-            <>
-              <span aria-hidden className="size-1.5 rounded-full bg-mint" />
-              <span>Live</span>
-              <span aria-hidden>·</span>
-            </>
-          ) : null}
           <span>
             {item.timeToStandUp ?? (isDemo ? "Runnable app" : isPresentation ? "Talk + slides" : "Agent skill")}
           </span>

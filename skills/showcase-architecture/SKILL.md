@@ -27,10 +27,8 @@ If no canvas MCP is available, produce a clear mermaid `flowchart LR` in chat, t
 
 ## What good looks like
 
-- CIBA Email and Hero Shield should **rhyme**: same grant shape, different labels (one user vs a seated board + calendar).
+- Simple CIBA Example and Hero Shield should **rhyme**: same grant shape, different labels (one user vs a seated board + calendar).
 - Party Animals: player → Auth0 → game → optional Token Vault → GitHub.
-- Trip Planner: one booking flow, four interruption types stacked, not four apps.
-- AWS Service Heroes: booth device (fast still) vs completion path (Token Vault after they leave).
 
 ## Do not
 

@@ -1,13 +1,14 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArchitectureFigure } from "@/components/architecture-figure";
+import { DemoWalkthrough } from "@/components/demo-walkthrough";
 import { Markdown } from "@/components/markdown";
 import { ScreenshotCarousel } from "@/components/screenshot-carousel";
 import { TopicChip } from "@/components/topic-chip";
 import { TrackedLink } from "@/components/tracked-link";
 import { getDemo, getDemos } from "@/lib/content";
 import { githubUserUrl } from "@/lib/github";
-import { btnBrand, btnPrimary, btnSecondary, inlineLink } from "@/lib/ui";
+import { btnBrand, inlineLink } from "@/lib/ui";
 
 export function generateStaticParams() {
   return getDemos().map((demo) => ({ slug: demo.slug }));
@@ -65,24 +66,9 @@ export default async function DemoPage({ params }: DemoParams) {
       </p>
 
       <div className="mt-8 flex flex-wrap gap-2">
-        {demo.liveUrl ? (
-          <TrackedLink href={demo.liveUrl} event="cta_live" className={btnPrimary}>
-            Live demo
-          </TrackedLink>
-        ) : null}
         <TrackedLink href={demo.repo} event="cta_repo" className={btnBrand}>
           Repository
         </TrackedLink>
-        {demo.blogUrl ? (
-          <TrackedLink href={demo.blogUrl} event="cta_blog" className={btnSecondary}>
-            Blog
-          </TrackedLink>
-        ) : null}
-        {demo.videoUrl ? (
-          <TrackedLink href={demo.videoUrl} event="cta_video" className={btnSecondary}>
-            Video
-          </TrackedLink>
-        ) : null}
       </div>
 
       <div className="mt-5 flex flex-wrap gap-2">
@@ -91,6 +77,8 @@ export default async function DemoPage({ params }: DemoParams) {
         ))}
       </div>
 
+      <DemoWalkthrough title={demo.title} video={demo.video} />
+
       {demo.screenshots.length > 0 ? (
         <div className="mt-12">
           <ScreenshotCarousel shots={demo.screenshots} title={demo.title} />
@@ -98,7 +86,7 @@ export default async function DemoPage({ params }: DemoParams) {
       ) : null}
 
       <section className="mt-20">
-        <h2 className="h2">The experience</h2>
+        <h2 className="h2">Overview</h2>
         <div className="mt-4">
           <Markdown>{demo.experience}</Markdown>
         </div>
@@ -119,10 +107,12 @@ export default async function DemoPage({ params }: DemoParams) {
       <section className="mt-20">
         <h2 className="h2">Run it</h2>
         <dl className="mt-6 grid gap-7 rounded-[12px] border border-line bg-bg-card p-5 sm:grid-cols-2 sm:p-6">
-          <div>
-            <dt className="text-[13px] text-ink-faint">Time to stand up</dt>
-            <dd className="mt-2 text-[15px] text-ink">{demo.timeToStandUp}</dd>
-          </div>
+          {demo.timeToStandUp ? (
+            <div>
+              <dt className="text-[13px] text-ink-faint">Time to stand up</dt>
+              <dd className="mt-2 text-[15px] text-ink">{demo.timeToStandUp}</dd>
+            </div>
+          ) : null}
           <div>
             <dt className="text-[13px] text-ink-faint">Stack</dt>
             <dd className="mt-2 text-[15px] text-ink-muted">{demo.stack.join(" · ")}</dd>
@@ -146,6 +136,21 @@ export default async function DemoPage({ params }: DemoParams) {
           .
         </p>
       </section>
+
+      {demo.resources.length > 0 ? (
+        <section className="mt-20 border-t border-line pt-10">
+          <h2 className="h2">More videos &amp; blog posts</h2>
+          <ul className="mt-5 space-y-2.5 text-[15px]">
+            {demo.resources.map(({ title, url }) => (
+              <li key={url}>
+                <TrackedLink href={url} event="cta_resource" className={inlineLink}>
+                  {title}
+                </TrackedLink>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       {related.length > 0 || demo.relatedRepos.length > 0 ? (
         <section className="mt-20 border-t border-line pt-10">

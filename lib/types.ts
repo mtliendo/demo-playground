@@ -15,6 +15,11 @@ export type RelatedRepo = {
   url: string;
 };
 
+export type DemoResource = {
+  title: string;
+  url: string;
+};
+
 export type Demo = {
   kind: "demo";
   slug: string;
@@ -23,10 +28,9 @@ export type Demo = {
   topics: Topic[];
   author: Author;
   repo: string;
-  liveUrl?: string;
-  blogUrl?: string;
-  videoUrl?: string;
-  timeToStandUp: string;
+  video?: string;
+  resources: DemoResource[];
+  timeToStandUp?: string;
   auth0Requirements: string[];
   otherRequirements: string[];
   talkTrack: string[];
@@ -90,6 +94,5 @@ export type CatalogItem = {
   topics: Topic[];
   href: string;
   timeToStandUp?: string;
-  liveUrl?: string;
   thumbnail?: string;
 };

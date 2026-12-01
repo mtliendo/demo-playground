@@ -4,8 +4,11 @@ import Image from "next/image";
 import { architectureAvailable, architectureRawUrl } from "@/lib/github";
 
 function localArchitecture(slug: string) {
-  const file = `/architecture/${slug}.png`;
-  return existsSync(path.join(process.cwd(), "public", file)) ? file : null;
+  for (const ext of ["png", "svg"]) {
+    const file = `/architecture/${slug}.${ext}`;
+    if (existsSync(path.join(process.cwd(), "public", file))) return file;
+  }
+  return null;
 }
 
 export async function ArchitectureFigure({
