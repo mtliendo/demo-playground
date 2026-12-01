@@ -44,7 +44,7 @@ export function SiteHeader() {
       </a>
 
       <div className="border-b border-line bg-bg/75 backdrop-blur-xl">
-        <div className="mx-auto flex h-[68px] max-w-6xl items-center justify-between gap-2 px-4 sm:gap-4 sm:px-6">
+        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-3 sm:h-[68px] sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:px-6 sm:py-0">
           <Link href="/" className="group flex shrink-0 items-center gap-2.5">
             <Mark />
             <span className="flex flex-col leading-none">
@@ -57,8 +57,8 @@ export function SiteHeader() {
             </span>
           </Link>
 
-          <nav className="flex min-w-0 items-center gap-1" aria-label="Primary">
-            <div className="flex min-w-0 items-center gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <nav className="flex flex-wrap items-center justify-between gap-1" aria-label="Primary">
+            <div className="flex flex-wrap items-center gap-1">
               {nav.map((item) => {
                 const active = pathname.startsWith(item.href);
                 return (

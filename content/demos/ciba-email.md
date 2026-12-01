@@ -9,8 +9,8 @@ author:
   github: mtliendo
 repo: https://github.com/mtliendo/ciba-email
 resources:
-  - title: I Gave My Bots Their Own Google Account
-    url: https://www.focusotter.com/articles/i-gave-my-bots-their-own-google-account
+  - title: Auth0 Docs — Client-Initiated Backchannel Authentication Flow
+    url: https://auth0.com/docs/get-started/authentication-and-authorization-flow/client-initiated-backchannel-authentication-flow
 timeToStandUp: 20–30 minutes
 auth0Requirements:
   - Confidential Regular Web Application (client secret)

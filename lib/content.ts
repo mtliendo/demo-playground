@@ -8,7 +8,7 @@ const CONTENT_ROOT = path.join(process.cwd(), "content");
 const SHOTS_ROOT = path.join(process.cwd(), "public", "shots");
 
 // Filenames are `01-the-game-library.webp`: the prefix orders them, the rest is
-// the caption. Adding a screenshot means dropping a file in, nothing else.
+// the caption. Keep capitals for names and acronyms (e.g. `01-MCP-server.webp`).
 function screenshotsFor(slug: string): Screenshot[] {
   const dir = path.join(SHOTS_ROOT, slug);
   if (!fs.existsSync(dir)) return [];
@@ -93,6 +93,7 @@ function splitSections(body: string) {
 function parseDemo(slug: string, data: Record<string, unknown>, body: string): Demo {
   const author = (data.author as { name?: string; github?: string }) ?? {};
   const { experience, setup } = splitSections(body);
+  const timeToStandUp = typeof data.timeToStandUp === "string" ? data.timeToStandUp.trim() : "";
   return {
     kind: "demo",
     slug,
@@ -103,7 +104,7 @@ function parseDemo(slug: string, data: Record<string, unknown>, body: string): D
     repo: String(data.repo ?? ""),
     video: typeof data.video === "string" ? data.video : undefined,
     resources: asResources(data.resources),
-    timeToStandUp: String(data.timeToStandUp ?? "Unknown"),
+    timeToStandUp: timeToStandUp && timeToStandUp.toLowerCase() !== "unknown" ? timeToStandUp : undefined,
     auth0Requirements: asStringArray(data.auth0Requirements),
     otherRequirements: asStringArray(data.otherRequirements),
     talkTrack: asStringArray(data.talkTrack),

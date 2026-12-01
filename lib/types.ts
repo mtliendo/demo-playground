@@ -30,7 +30,7 @@ export type Demo = {
   repo: string;
   video?: string;
   resources: DemoResource[];
-  timeToStandUp: string;
+  timeToStandUp?: string;
   auth0Requirements: string[];
   otherRequirements: string[];
   talkTrack: string[];

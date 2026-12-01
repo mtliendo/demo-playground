@@ -190,9 +190,9 @@ Hard ceilings. If a page exceeds these, cut — don't shrink the type.
 Metadata that is not load-bearing (`seenAt`, `stack`, related repos) lives inline in a
 definition row, not as its own H2 with 40px of air above it.
 
-**Header.** Gradient mark, a two-line lockup (`Auth0 DevRel` eyebrow over `Demo Library`), two
-destinations, and Submit. A "Catalog" link would duplicate the wordmark, and at 390px the extra
-link pushes Submit off the viewport. Verified by harness, not by eye.
+**Header.** Gradient mark, a two-line lockup (`Auth0 DevRel` eyebrow over `Demo Library`), three
+destinations, and Submit. The wordmark links to the catalog. On phones the navigation sits below
+the wordmark so every link stays visible.
 
 **Actions are orange.** `--signal` fills the Repository button and the header's Submit. Repository
 is the one action every demo entry has. This overrides the

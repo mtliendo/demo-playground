@@ -107,10 +107,12 @@ export default async function DemoPage({ params }: DemoParams) {
       <section className="mt-20">
         <h2 className="h2">Run it</h2>
         <dl className="mt-6 grid gap-7 rounded-[12px] border border-line bg-bg-card p-5 sm:grid-cols-2 sm:p-6">
-          <div>
-            <dt className="text-[13px] text-ink-faint">Time to stand up</dt>
-            <dd className="mt-2 text-[15px] text-ink">{demo.timeToStandUp}</dd>
-          </div>
+          {demo.timeToStandUp ? (
+            <div>
+              <dt className="text-[13px] text-ink-faint">Time to stand up</dt>
+              <dd className="mt-2 text-[15px] text-ink">{demo.timeToStandUp}</dd>
+            </div>
+          ) : null}
           <div>
             <dt className="text-[13px] text-ink-faint">Stack</dt>
             <dd className="mt-2 text-[15px] text-ink-muted">{demo.stack.join(" · ")}</dd>
