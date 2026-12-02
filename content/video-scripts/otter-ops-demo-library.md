@@ -102,7 +102,6 @@ The point of the demo is where rejection happens: at the gateway, before applica
 [Return to the Otter Ops title screen. End on the Demo Library URL.]
 
 You can find Otter Ops in the Demo Library.
-Little paws. Proper permissions.
 
 ## Vertical cutdowns
 
