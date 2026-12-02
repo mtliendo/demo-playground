@@ -8,14 +8,14 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/focusOtter/poppy-otter-outfitters
-video: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/dd594cf8-5eb1-41ec-b4a2-b4eaea281889.mp4
+video: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/e0a86cbe-9304-4d6b-a92f-63a65eb32f5a.mp4
 resources:
   - title: Vertical clip — The problem Poppy solves
-    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/3ce82ca4-8cae-46ee-a68a-cbd0c222d3aa.mp4
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/397b1327-ad2e-48a0-9c5f-f81abc094890.mp4
   - title: Vertical clip — Approval before checkout
-    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/bfa9a4fb-74dd-463c-90ae-315883d7a6db.mp4
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/f5261903-df4b-4f24-a935-85f1dd5139e8.mp4
   - title: Vertical clip — Auth0 setup
-    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/e2e2f5c9-bef7-4b46-92e1-1dae6983bdf3.mp4
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/72a3bef8-629e-4105-845c-97f9e079174b.mp4
 auth0Requirements:
   - Auth0 Personal Agents beta on the poppy-liendo tenant
   - Auth0 customer sign-in, scoped API, and a plain CIMD client for the agent
