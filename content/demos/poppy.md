@@ -8,7 +8,7 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/focusOtter/poppy-otter-outfitters
-video: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/09a30e50-263e-441e-a9ef-fa8bde7ef83f.mp4
+video: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/438762df-ae19-49dd-bf70-602c18b8d74a.mp4
 resources:
   - title: Vertical clip — The problem Poppy solves
     url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/26c1c52e-7b4d-4c10-98c7-dc75bd6661ea.mp4
