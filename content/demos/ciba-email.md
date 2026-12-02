@@ -8,9 +8,16 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/mtliendo/ciba-email
+video: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/4a4aa808-2725-47be-823c-d018ea615561.mp4
 resources:
   - title: Auth0 Docs — Client-Initiated Backchannel Authentication Flow
     url: https://auth0.com/docs/get-started/authentication-and-authorization-flow/client-initiated-backchannel-authentication-flow
+  - title: Vertical clip — Approval boundary
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/2e68db96-89f0-4775-9f29-2e2a4b2c7211.mp4
+  - title: Vertical clip — Decline writes nothing
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/064aed0e-9ea0-48c0-8575-310d0bbb3847.mp4
+  - title: Vertical clip — Run it yourself
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/13c367e0-f4fa-45c2-b4ca-b72a6ade469c.mp4
 timeToStandUp: 20–30 minutes
 auth0Requirements:
   - Confidential Regular Web Application (client secret)
