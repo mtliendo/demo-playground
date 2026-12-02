@@ -8,6 +8,14 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/focusOtter/google-token-vault
+video: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/63cdf545-14bc-4e52-9d04-0bd23c347345.mp4
+resources:
+  - title: Vertical clip — Connect before Calendar
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/179b9214-63c7-48ed-918b-9121b728956c.mp4
+  - title: Vertical clip — Drafts not sent
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/e7866ef5-9287-428a-b2b0-b058b6f20a64.mp4
+  - title: Vertical clip — Run it yourself
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/53f697d9-7354-445b-9864-428b9163a1c7.mp4
 timeToStandUp: 1–2 hours
 auth0Requirements:
   - Regular Web Application with Authorization Code, Refresh Token, and Token Vault grants
