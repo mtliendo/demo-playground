@@ -11,9 +11,9 @@ repo: https://github.com/focusOtter/poppy-otter-outfitters
 video: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/e0a86cbe-9304-4d6b-a92f-63a65eb32f5a.mp4
 resources:
   - title: Vertical clip — The problem Poppy solves
-    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/397b1327-ad2e-48a0-9c5f-f81abc094890.mp4
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/ecbb9d33-de12-4bbf-ae35-464da296f17d.mp4
   - title: Vertical clip — Approval before checkout
-    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/f5261903-df4b-4f24-a935-85f1dd5139e8.mp4
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/6ec74289-ab19-45d1-a968-431019caaf07.mp4
   - title: Vertical clip — Auth0 setup
     url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/72a3bef8-629e-4105-845c-97f9e079174b.mp4
 auth0Requirements:
