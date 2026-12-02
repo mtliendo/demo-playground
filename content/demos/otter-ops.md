@@ -7,6 +7,14 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/focusOtter/auth0-api-gateway-otters
+video: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/927af45b-12c2-4f62-9c0b-aa143aa71078.mp4
+resources:
+  - title: Vertical clip — Permission boundary
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/e9287aee-b9bc-444b-9f90-13d97655a1ee.mp4
+  - title: Vertical clip — Tokenless 401
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/2c475774-9804-4d8e-b217-c42b10d25884.mp4
+  - title: Vertical clip — Getting started
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/1f9bd874-850e-4965-acf6-ee941f60e3e9.mp4
 timeToStandUp: 30–60 minutes
 auth0Requirements:
   - Regular Web Application with callback and logout URLs for the Next.js app
