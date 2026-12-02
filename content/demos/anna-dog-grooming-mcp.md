@@ -8,14 +8,6 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/mtliendo/anna-dog-grooming-workshop/tree/phase-3-mcp
-video: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/69e04868-0ca5-42ee-8b98-8643c4a1fbae.mp4
-resources:
-  - title: Vertical clip — From web app to MCP server
-    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/d073fdb5-af6a-4117-8686-e943971d86b2.mp4
-  - title: Vertical clip — Consent before the agent books
-    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/ca9eda67-4e1f-4589-8af8-3a030700c201.mp4
-  - title: Vertical clip — Test locally, then use Devin
-    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/2f321b50-23ff-402a-8d1c-702a0b709cf1.mp4
 auth0Requirements:
   - Auth0 API for the MCP endpoint with Dynamic Client Registration
   - bookings:read and bookings:write scopes
