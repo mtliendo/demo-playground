@@ -10,6 +10,14 @@ author:
   name: Michael Liendo
   github: mtliendo
 repo: https://github.com/mtliendo/insurance-demo-new
+video: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/488c8a43-29af-47ed-be66-8d816291c77f.mp4
+resources:
+  - title: Vertical clip — File a claim
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/0ace08c3-8851-4c49-ad07-bf37e0d0c61c.mp4
+  - title: Vertical clip — Email approval
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/5fd5bee4-7ee7-445d-901a-2058443f261a.mp4
+  - title: Vertical clip — Run the demo
+    url: https://database.blotato.io/storage/v1/object/public/public_media/2eb59ffd-1eac-4625-852b-735ac4ad76c5/f08cbf31-c5bf-48bf-a7c6-2fed384ea1c8.mp4
 timeToStandUp: 1–2 hours
 auth0Requirements:
   - Regular Web Application (client secret required — not a SPA)
