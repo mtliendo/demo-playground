@@ -1,6 +1,6 @@
 ---
 title: Hero Shield
-oneLiner: Superhero car insurance — file a claim by talking to an agent, then a CIBA board approves it over email.
+oneLiner: Superhero car insurance — file a claim by talking to an agent, and confirm cancellation by CIBA email.
 topics:
   - ai-agents
   - ciba
@@ -14,17 +14,17 @@ timeToStandUp: 1–2 hours
 auth0Requirements:
   - Regular Web Application (client secret required — not a SPA)
   - Paid tenant with the Auth0 for AI Agents add-on
-  - CIBA enabled with the email channel (requested_expiry=600)
+  - CIBA enabled with the email channel (requested_expiry=301)
   - Token Vault with a Google connection for the host calendar
-  - Board members need verified email addresses
+  - The signed-in user needs a verified email address to approve a cancellation
 otherRequirements:
   - Neon Postgres
   - Anthropic API key
   - Node 22+ and pnpm
 talkTrack:
-  - The room scans one QR. The host files a Hulk-smashed Honda claim in chat.
-  - Approval is not a button in the app — Auth0 emails the seated board. The projector ticks as they accept or decline.
-  - A yes is hollow until Token Vault can write the host’s Google Calendar event. That is the third-party grant, not a stored refresh token in your database.
+  - The host files a Hulk-smashed Honda claim in chat. Confirming submission marks it approved without CIBA.
+  - 'Ask “cancel my claim” in chat: Auth0 emails the signed-in user, and the claim is cancelled only if they accept.'
+  - Separately, the host can ask the agent to schedule an event on Google Calendar through Token Vault, without storing a refresh token in the app’s database.
 seenAt: []
 seeAlso:
   - ciba-email
@@ -38,7 +38,7 @@ stack:
 
 ## experience
 
-A conference-demo insurance desk. The audience joins through Universal Login. The host seats a CIBA board from verified joiners, then files a claim by talking to an AI agent (white 2006 Honda Pilot, Hulk-smashed). Confirming the claim starts CIBA email for each seated member — never the host, never the whole room. When yeses hit the threshold, Token Vault writes one event on the **host** Google Calendar.
+A conference-demo insurance desk. Sign in through Universal Login and file a claim by talking to an AI agent (white 2006 Honda Pilot, Hulk-smashed). Confirming submission marks the claim approved without CIBA. Ask the agent to cancel the claim and Auth0 sends a CIBA approval email to the signed-in user. Accepting cancels the claim; declining or letting the request expire leaves it unchanged. Separately, the host can give the agent a date and time to add an event to the host’s Google Calendar through Token Vault.
 
 This is the stage script. If you only need to teach the grant, start with [Simple CIBA Example](/demos/ciba-email).
 
@@ -48,9 +48,9 @@ Setup lives in [SETUP.md](https://github.com/mtliendo/insurance-demo-new/blob/ma
 
 1. `pnpm install` and copy `.env.example` to `.env.local`.
 2. Create a **Regular Web Application**. Callback `http://localhost:3000/auth/callback`. You need a client secret.
-3. Enable CIBA on that app and select the **email** channel. Use `requested_expiry=600` so Auth0 picks email, not Guardian push (≤300 seconds).
-4. Enable Token Vault and connect Google for the host calendar. The app refuses to send CIBA if the host calendar is not connected.
+3. Enable CIBA on that app and select the **email** channel. The cancellation request uses `requested_expiry=301` so Auth0 picks email, not Guardian push (≤300 seconds).
+4. Enable Token Vault and connect Google in `/settings` for the host calendar. This is separate from cancellation and isn’t required to send the CIBA email.
 5. Provision Neon and run the schema migration. Add an Anthropic API key.
-6. Restart `pnpm dev`. Join from a second browser as a user with a **verified** email before you try to seat a board.
+6. Restart `pnpm dev`. Sign in with a **verified** email, file a claim, then ask the agent to cancel it and accept the CIBA email.
 
 CIBA is not on the Free plan. Reuse one paid demo tenant across later CIBA apps.
