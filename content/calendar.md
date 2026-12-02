@@ -32,6 +32,48 @@ Drafts and media: [mtliendo/demo-playground#22](https://github.com/mtliendo/demo
 
 LinkedIn gets clip 1 only; clips 2 and 3 can go there later. TikTok is skipped for now.
 
+## API Gateway short
+
+Drafts: [mtliendo/focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24). The final cut needs Michael's voiceover; the script, captions, and slots need his approval. AI-content label off (real voice, no avatar).
+
+| Date | Time (CT) | Platform | Piece | Drafts | Status |
+| --- | --- | --- | --- | --- | --- |
+| Thu Dec 3, 2026 | 11:43 AM | YouTube Short | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
+| Thu Dec 3, 2026 | 6:12 PM | Instagram Reel | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
+| Fri Dec 4, 2026 | 12:27 PM | TikTok | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
+
+## Poppy explainer
+
+Drafts: [focusOtter/poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6). Michael's voiceover is needed by Thu Dec 3, with cut approval by Fri Dec 4 morning; otherwise the slots move to the next open day. Copy approval is also required. AI-content label off for the real-voice cut; turn it on if an avatar is added.
+
+| Date | Time (CT) | Platform | Piece | Drafts | Status |
+| --- | --- | --- | --- | --- | --- |
+| Fri Dec 4, 2026 | 8:47 AM | LinkedIn | Poppy explainer | [poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
+| Sat Dec 5, 2026 | 9:23 AM | X (2-post thread) | Poppy explainer | [poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
+| Sat Dec 5, 2026 | 11:17 AM | YouTube Short | Poppy explainer | [poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
+| Sat Dec 5, 2026 | 12:13 PM | Instagram Reel | Poppy explainer | [poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
+| Sat Dec 5, 2026 | 4:19 PM | TikTok | Poppy explainer (optional) | [poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
+
+## Auth0 MCP long form
+
+Drafts: [mtliendo/anna-dog-grooming-workshop#14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14). Waiting on Michael's voiceover, remaining captures, and per-piece approval. The X thread needs the video URL. If the edit slips, see the fallback in the drafts issue. AI-content label off (real voice, no avatar).
+
+| Date | Time (CT) | Platform | Piece | Drafts | Status |
+| --- | --- | --- | --- | --- | --- |
+| Fri Dec 4, 2026 | 1:53 PM | YouTube video | Auth0 MCP long form | [anna-dog-grooming-workshop#14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14) | proposed |
+| Fri Dec 4, 2026 | 2:37 PM | X (thread) | Auth0 MCP long form | [anna-dog-grooming-workshop#14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14) | proposed |
+| Fri Dec 4, 2026 | 3:41 PM | LinkedIn | Auth0 MCP long form | [anna-dog-grooming-workshop#14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14) | proposed |
+
+## Poppy how-to
+
+Drafts: [focusOtter/poppy-otter-outfitters#7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7). Pending approval of the final cut and exact post text and media; promote only after the tutorial is live. No avatar or cloned voice planned.
+
+| Date | Time (CT) | Platform | Piece | Drafts | Status |
+| --- | --- | --- | --- | --- | --- |
+| Sun Dec 6, 2026 | 9:38 AM | YouTube video | Poppy how-to | [poppy-otter-outfitters#7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7) | proposed |
+| Sun Dec 6, 2026 | 10:14 AM | X (thread) | Poppy how-to | [poppy-otter-outfitters#7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7) | proposed |
+| Sun Dec 6, 2026 | 11:07 AM | LinkedIn | Poppy how-to | [poppy-otter-outfitters#7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7) | proposed |
+
 ## Simple CIBA Example clips
 
 Drafts and media: [mtliendo/demo-playground#25](https://github.com/mtliendo/demo-playground/issues/25). AI-content label on for every cut (see the drafts issue). The schedule assumes Otter Ops keeps its Dec 2–4 slots.
