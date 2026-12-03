@@ -12,23 +12,23 @@ Status values:
 
 ## Otter Ops vertical clips
 
-Drafts and media: [mtliendo/demo-playground#22](https://github.com/mtliendo/demo-playground/issues/22). AI-content label on for every clip (see the drafts issue).
+Drafts and media: [#22](https://github.com/mtliendo/demo-playground/issues/22). First pass uses Michael's ElevenLabs voice clone and, in clip 1, a HeyGen avatar shot, so the AI-content label is on for every clip. It can come off if he swaps in his own recording with no avatar. Posting starts the week of Dec 7. Tue and Wed run in the afternoon so they don't collide with the Simple CIBA Example morning and midday slots.
 
 | Date | Time (CT) | Platform | Piece | Drafts | Status |
 | --- | --- | --- | --- | --- | --- |
-| Wed Dec 2, 2026 | 8:43 AM | LinkedIn | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Wed Dec 2, 2026 | 9:17 AM | X | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Wed Dec 2, 2026 | 11:23 AM | YouTube Short | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Wed Dec 2, 2026 | 12:07 PM | Instagram Reel | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Wed Dec 2, 2026 | 12:37 PM | Facebook Reel | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Thu Dec 3, 2026 | 9:13 AM | X | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Thu Dec 3, 2026 | 11:27 AM | YouTube Short | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Thu Dec 3, 2026 | 12:11 PM | Instagram Reel | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Thu Dec 3, 2026 | 12:41 PM | Facebook Reel | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Fri Dec 4, 2026 | 9:19 AM | X | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Fri Dec 4, 2026 | 11:21 AM | YouTube Short | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Fri Dec 4, 2026 | 12:03 PM | Instagram Reel | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Fri Dec 4, 2026 | 12:33 PM | Facebook Reel | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Tue Dec 8, 2026 | 8:41 AM | LinkedIn | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Tue Dec 8, 2026 | 3:47 PM | X | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Tue Dec 8, 2026 | 4:13 PM | YouTube Short | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Tue Dec 8, 2026 | 5:07 PM | Instagram Reel | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Tue Dec 8, 2026 | 5:37 PM | Facebook Reel | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Wed Dec 9, 2026 | 3:43 PM | X | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Wed Dec 9, 2026 | 4:17 PM | YouTube Short | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Wed Dec 9, 2026 | 5:11 PM | Instagram Reel | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Wed Dec 9, 2026 | 5:41 PM | Facebook Reel | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Fri Dec 11, 2026 | 9:17 AM | X | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Fri Dec 11, 2026 | 11:23 AM | YouTube Short | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Fri Dec 11, 2026 | 12:07 PM | Instagram Reel | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Fri Dec 11, 2026 | 12:37 PM | Facebook Reel | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
 
 LinkedIn gets clip 1 only; clips 2 and 3 can go there later. TikTok is skipped for now.
 
@@ -76,7 +76,7 @@ Drafts: [focusOtter/poppy-otter-outfitters#7](https://github.com/focusOtter/popp
 
 ## Simple CIBA Example clips
 
-Drafts and media: [mtliendo/demo-playground#25](https://github.com/mtliendo/demo-playground/issues/25). AI-content label on for every cut (see the drafts issue). The schedule assumes Otter Ops keeps its Dec 2–4 slots.
+Drafts and media: [mtliendo/demo-playground#25](https://github.com/mtliendo/demo-playground/issues/25). AI-content label on for every cut (see the drafts issue). Otter Ops shares this week in afternoon slots on Tue and Wed, and Fri morning.
 
 | Date | Time (CT) | Platform | Piece | Drafts | Status |
 | --- | --- | --- | --- | --- | --- |
