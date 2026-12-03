@@ -1,157 +1,77 @@
 # Content calendar
 
-Posting schedule for Demo Library content. All times are America/Chicago.
+## Dec 7–13, 2026
 
-**Nothing here is posted or scheduled.** A row moves to `approved` only after Michael approves that exact piece (text and media). Only then is a Blotato post created with an explicit `scheduledTime`.
+Posting proposals for the Demo Library and related projects. All times are America/Chicago. This calendar preserves the [Otter Ops slots from PR #37](https://github.com/mtliendo/demo-playground/pull/37) and the [Simple CIBA slots from issue #25](https://github.com/mtliendo/demo-playground/issues/25). For the other pieces, this week replaces the older proposed dates in the linked draft issues.
 
-Status values:
+**Every slot is proposed. Nothing is posted or scheduled.** Michael reviews the video drafts first. A slot only holds when the asset is ready and Michael has approved the exact text, media, and time for that platform. If a cut or approval misses its slot, propose a new time; don't publish or schedule it automatically.
 
-- `proposed`: suggested slot, waiting for Michael's approval
-- `held`: Michael put it on hold; no slot until he picks it back up
-- `approved`: Michael approved the exact text and media for this slot
+**First-pass video:** Reuse available cuts and footage for low-cost review drafts with Michael's ElevenLabs voice clone and a simple HeyGen avatar. Existing Otter Ops and Simple CIBA cuts already use the clone; only some have an avatar beat (see below). `[AI]` means the AI-content label is **ON** wherever the platform supports it if that version is approved for publication. On X and LinkedIn, there is no label field in Blotato; include any synthetic-media disclosure in the copy Michael approves. For stills or silent excerpts, use the label only if the asset itself contains the avatar or cloned voice. Recheck against the approved final export.
 
-## Otter Ops vertical clips
+| Date | Time (CT) | Platform | Piece | Asset | Copy source | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mon Dec 7, 2026 | 8:43 AM | LinkedIn (Michael Liendo) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Horizontal Demo Library walkthrough [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Mon Dec 7, 2026 | 9:17 AM | X thread (@focusotter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Horizontal Demo Library walkthrough [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Mon Dec 7, 2026 | 10:47 AM | X thread (@focusotter) | API Gateway article ([Blog #16](https://github.com/mtliendo/focusotter-blog-2025/issues/16)) | Article cover and diagrams; no video | [Writer revision](https://github.com/mtliendo/focusotter-blog-2025/issues/16#issuecomment-7330287504) | proposed |
+| Mon Dec 7, 2026 | 11:23 AM | YouTube video (@focus_otter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Horizontal Demo Library walkthrough [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Tue Dec 8, 2026 | 8:41 AM | LinkedIn (Michael Liendo) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 1: Permission boundary [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Tue Dec 8, 2026 | 9:13 AM | X (@focusotter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 1: Approval boundary [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Tue Dec 8, 2026 | 10:13 AM | LinkedIn (Michael Liendo) | API Gateway article ([Blog #16](https://github.com/mtliendo/focusotter-blog-2025/issues/16)) | Architecture image; no video | [Writer revision](https://github.com/mtliendo/focusotter-blog-2025/issues/16#issuecomment-7330287504) | proposed |
+| Tue Dec 8, 2026 | 10:53 AM | X thread (@focusotter) | Poppy explainer ([Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6)) | 45-second vertical explainer [AI] | [Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
+| Tue Dec 8, 2026 | 11:27 AM | YouTube Short (@focus_otter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 1: Approval boundary [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Tue Dec 8, 2026 | 12:07 PM | Instagram Reel (focus_otter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 1: Approval boundary [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Tue Dec 8, 2026 | 12:37 PM | Facebook Reel (Michael Liendo) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 1: Approval boundary [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Tue Dec 8, 2026 | 1:41 PM | YouTube Short (@focus_otter) | Poppy explainer ([Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6)) | 45-second vertical explainer [AI] | [Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
+| Tue Dec 8, 2026 | 3:47 PM | X (@focusotter) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 1: Permission boundary [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Tue Dec 8, 2026 | 4:13 PM | YouTube Short (@focus_otter) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 1: Permission boundary [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Tue Dec 8, 2026 | 5:07 PM | Instagram Reel (focus_otter) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 1: Permission boundary [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Tue Dec 8, 2026 | 5:37 PM | Facebook Reel (Michael Liendo) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 1: Permission boundary [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Wed Dec 9, 2026 | 9:19 AM | X (@focusotter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 2: Decline writes nothing [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Wed Dec 9, 2026 | 10:43 AM | X thread (@focusotter) | Orbit ([Demo Library #26](https://github.com/mtliendo/demo-playground/issues/26)) | Horizontal Demo Library walkthrough [AI] | [Demo Library #26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
+| Wed Dec 9, 2026 | 11:21 AM | YouTube Short (@focus_otter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 2: Decline writes nothing [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Wed Dec 9, 2026 | 12:11 PM | Instagram Reel (focus_otter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 2: Decline writes nothing [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Wed Dec 9, 2026 | 12:41 PM | Facebook Reel (Michael Liendo) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 2: Decline writes nothing [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Wed Dec 9, 2026 | 12:53 PM | YouTube video (@focus_otter) | Creating an MCP server in Auth0 ([Workshop #14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14)) | ~9-minute Phase 3 walkthrough [AI] | [Workshop #14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14) | proposed |
+| Wed Dec 9, 2026 | 3:43 PM | X (@focusotter) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 2: Tokenless 401 [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Wed Dec 9, 2026 | 4:17 PM | YouTube Short (@focus_otter) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 2: Tokenless 401 [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Wed Dec 9, 2026 | 5:11 PM | Instagram Reel (focus_otter) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 2: Tokenless 401 [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Wed Dec 9, 2026 | 5:41 PM | Facebook Reel (Michael Liendo) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 2: Tokenless 401 [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Wed Dec 9, 2026 | 6:12 PM | Instagram Reel (focus_otter) | Poppy explainer ([Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6)) | 45-second vertical explainer [AI] | [Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
+| Thu Dec 10, 2026 | 8:47 AM | LinkedIn (Michael Liendo) | Poppy explainer ([Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6)) | 45-second vertical explainer [AI] | [Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
+| Thu Dec 10, 2026 | 9:11 AM | X (@focusotter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 3: Run it yourself [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Thu Dec 10, 2026 | 10:07 AM | X thread (@focusotter) | Creating an MCP server in Auth0 ([Workshop #14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14)) | 30–40-second Devin booking cut and supporting stills [AI if synthetic audio/avatar is retained]; needs live YouTube URL | [Workshop #14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14) | proposed |
+| Thu Dec 10, 2026 | 10:37 AM | LinkedIn (Michael Liendo) | Orbit ([Demo Library #26](https://github.com/mtliendo/demo-playground/issues/26)) | Horizontal Demo Library walkthrough [AI] | [Demo Library #26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
+| Thu Dec 10, 2026 | 11:29 AM | YouTube Short (@focus_otter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 3: Run it yourself [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Thu Dec 10, 2026 | 11:43 AM | X (@focusotter) | API Gateway short ([Blog #24](https://github.com/mtliendo/focusotter-blog-2025/issues/24)) | 53-second vertical working-demo cut [AI] | [Blog #24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) (source only; X copy not drafted) | proposed |
+| Thu Dec 10, 2026 | 12:03 PM | Instagram Reel (focus_otter) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 3: Run it yourself [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Thu Dec 10, 2026 | 12:23 PM | YouTube video (@focus_otter) | Orbit ([Demo Library #26](https://github.com/mtliendo/demo-playground/issues/26)) | Horizontal Demo Library walkthrough [AI] | [Demo Library #26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
+| Thu Dec 10, 2026 | 12:33 PM | Facebook Reel (Michael Liendo) | Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)) | Clip 3: Run it yourself [AI] | [Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
+| Thu Dec 10, 2026 | 1:37 PM | YouTube Short (@focus_otter) | API Gateway short ([Blog #24](https://github.com/mtliendo/focusotter-blog-2025/issues/24)) | 53-second vertical working-demo cut [AI] | [Blog #24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
+| Thu Dec 10, 2026 | 7:17 PM | TikTok (@focus.otter) | Poppy explainer ([Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6)) | 45-second vertical explainer [AI]; optional | [Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
+| Fri Dec 11, 2026 | 8:43 AM | LinkedIn (Michael Liendo) | Creating an MCP server in Auth0 ([Workshop #14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14)) | Thumbnail or consent/booking still; needs live YouTube URL | [Workshop #14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14) | proposed |
+| Fri Dec 11, 2026 | 9:17 AM | X (@focusotter) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 3: Getting started [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Fri Dec 11, 2026 | 10:41 AM | X thread (@focusotter) | Hero Shield ([Demo Library #27](https://github.com/mtliendo/demo-playground/issues/27)) | Horizontal walkthrough [AI]; edit and Calendar shots pending | [Demo Library #27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
+| Fri Dec 11, 2026 | 11:23 AM | YouTube Short (@focus_otter) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 3: Getting started [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Fri Dec 11, 2026 | 12:07 PM | Instagram Reel (focus_otter) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 3: Getting started [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Fri Dec 11, 2026 | 12:17 PM | YouTube video (@focus_otter) | Poppy how-to ([Poppy #7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7)) | 10:30 horizontal tutorial [AI] | [Poppy #7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7) | proposed |
+| Fri Dec 11, 2026 | 12:37 PM | Facebook Reel (Michael Liendo) | Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)) | Clip 3: Getting started [AI] | [Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+| Fri Dec 11, 2026 | 6:23 PM | Instagram Reel (focus_otter) | API Gateway short ([Blog #24](https://github.com/mtliendo/focusotter-blog-2025/issues/24)) | 53-second vertical working-demo cut [AI] | [Blog #24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
+| Sat Dec 12, 2026 | 9:23 AM | X thread (@focusotter) | Poppy how-to ([Poppy #7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7)) | Silent cart-approval and receipt crop [AI if avatar is retained]; needs live YouTube URL | [Poppy #7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7) | proposed |
+| Sat Dec 12, 2026 | 10:37 AM | LinkedIn (Michael Liendo) | Hero Shield ([Demo Library #27](https://github.com/mtliendo/demo-playground/issues/27)) | Horizontal walkthrough [AI]; edit and Calendar shots pending | [Demo Library #27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
+| Sat Dec 12, 2026 | 11:27 AM | YouTube video (@focus_otter) | Hero Shield ([Demo Library #27](https://github.com/mtliendo/demo-playground/issues/27)) | Horizontal walkthrough [AI]; edit and Calendar shots pending | [Demo Library #27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
+| Sat Dec 12, 2026 | 6:17 PM | TikTok (@focus.otter) | API Gateway short ([Blog #24](https://github.com/mtliendo/focusotter-blog-2025/issues/24)) | 53-second vertical working-demo cut [AI] | [Blog #24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
+| Sun Dec 13, 2026 | 11:07 AM | LinkedIn (Michael Liendo) | Poppy how-to ([Poppy #7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7)) | Cropped receipt still; needs live YouTube URL | [Poppy #7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7) | proposed |
 
-Drafts and media: [#22](https://github.com/mtliendo/demo-playground/issues/22). First pass uses Michael's ElevenLabs voice clone and, in clip 1, a HeyGen avatar shot, so the AI-content label is on for every clip. It can come off if he swaps in his own recording with no avatar. Posting starts the week of Dec 7. Tue and Wed run in the afternoon so they don't collide with the Simple CIBA Example morning and midday slots.
+### Draft readiness and follow-ups
 
-| Date | Time (CT) | Platform | Piece | Drafts | Status |
-| --- | --- | --- | --- | --- | --- |
-| Tue Dec 8, 2026 | 8:41 AM | LinkedIn | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Tue Dec 8, 2026 | 3:47 PM | X | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Tue Dec 8, 2026 | 4:13 PM | YouTube Short | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Tue Dec 8, 2026 | 5:07 PM | Instagram Reel | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Tue Dec 8, 2026 | 5:37 PM | Facebook Reel | Clip 1: Permission boundary | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Wed Dec 9, 2026 | 3:43 PM | X | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Wed Dec 9, 2026 | 4:17 PM | YouTube Short | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Wed Dec 9, 2026 | 5:11 PM | Instagram Reel | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Wed Dec 9, 2026 | 5:41 PM | Facebook Reel | Clip 2: Tokenless 401 | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Fri Dec 11, 2026 | 9:17 AM | X | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Fri Dec 11, 2026 | 11:23 AM | YouTube Short | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Fri Dec 11, 2026 | 12:07 PM | Instagram Reel | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
-| Fri Dec 11, 2026 | 12:37 PM | Facebook Reel | Clip 3: Getting started | [#22](https://github.com/mtliendo/demo-playground/issues/22) | proposed |
+- **API Gateway article ([Blog #16](https://github.com/mtliendo/focusotter-blog-2025/issues/16)):** [The hold was lifted Dec 3](https://github.com/mtliendo/focusotter-blog-2025/issues/16#issuecomment-7381806542). Use the current X thread and LinkedIn drafts, not the old hold or the older captions. The article is already live; no video is required for these two posts.
+- **Simple CIBA Example ([Demo Library #25](https://github.com/mtliendo/demo-playground/issues/25)):** The walkthrough and three verticals are available for review in the issue. All four use the clone; the walkthrough and Clip 2 already have a HeyGen beat. The Demo Library video approval isn't approval to post socially. LinkedIn gets only the walkthrough; TikTok is skipped.
+- **Poppy explainer ([Poppy #6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6)):** Assemble the first pass from the existing consent, receipt, and Activity footage. TikTok is optional and uses the same cut; no extra edit.
+- **Otter Ops ([Demo Library #22](https://github.com/mtliendo/demo-playground/issues/22)):** [First-pass drafts are available](https://github.com/mtliendo/demo-playground/issues/22#issuecomment-7394953457). All three use the clone; Clip 1 already has an avatar outro. No additional LinkedIn or TikTok slots.
+- **Auth0 MCP long form ([Workshop #14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14)):** The walkthrough still needs the remaining captures and edit. Publish the approved YouTube video before either promotional slot; use the actual URL in the approved copy. The separate Demo Library cutdowns are not part of this package.
+- **Orbit ([Demo Library #26](https://github.com/mtliendo/demo-playground/issues/26)):** The four cuts were still in QA per the draft issue; the first pass and approval must be ready before the walkthrough can take its slots. Follow-up queue: Connect before Calendar, Drafts, not sent, and Run it yourself for X, YouTube Shorts, Instagram Reels, and Facebook Reels.
+- **API Gateway short ([Blog #24](https://github.com/mtliendo/focusotter-blog-2025/issues/24)):** The base clip exists; the first-pass narration, avatar, and captions still need to be assembled. The X slot is tentative until there's a dedicated X draft; don't reuse the article thread as short-form copy. Before approval, reconcile the captions with the now-live article as noted in the issue.
+- **Poppy how-to ([Poppy #7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7)):** Verify usable Phase 2 consent and checkout footage and capture gaps before assembling the first pass. Publish the approved YouTube tutorial before promoting it on X or LinkedIn. The explainer covers Shorts/Reels/TikTok.
+- **Hero Shield ([Demo Library #27](https://github.com/mtliendo/demo-playground/issues/27)):** No edited cuts yet. The walkthrough needs the missing Calendar connect/event footage; check that the linked demo page reflects the current claim and cancellation flow before approval. Follow-up queue: Hulk claim to calendar, Cancelling needs your yes, and Run it yourself for X, YouTube Shorts, Instagram Reels, and Facebook Reels. If the walkthrough isn't ready, leave its slots unused and propose new dates after review.
 
-LinkedIn gets clip 1 only; clips 2 and 3 can go there later. TikTok is skipped for now.
-
-## API Gateway short
-
-Drafts: [mtliendo/focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24). The final cut needs Michael's voiceover; the script, captions, and slots need his approval. AI-content label off (real voice, no avatar).
-
-| Date | Time (CT) | Platform | Piece | Drafts | Status |
-| --- | --- | --- | --- | --- | --- |
-| Thu Dec 3, 2026 | 11:43 AM | YouTube Short | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
-| Thu Dec 3, 2026 | 6:12 PM | Instagram Reel | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
-| Fri Dec 4, 2026 | 12:27 PM | TikTok | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
-
-## Poppy explainer
-
-Drafts: [focusOtter/poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6). Michael's voiceover is needed by Thu Dec 3, with cut approval by Fri Dec 4 morning; otherwise the slots move to the next open day. Copy approval is also required. AI-content label off for the real-voice cut; turn it on if an avatar is added.
-
-| Date | Time (CT) | Platform | Piece | Drafts | Status |
-| --- | --- | --- | --- | --- | --- |
-| Fri Dec 4, 2026 | 8:47 AM | LinkedIn | Poppy explainer | [poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
-| Sat Dec 5, 2026 | 9:23 AM | X (2-post thread) | Poppy explainer | [poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
-| Sat Dec 5, 2026 | 11:17 AM | YouTube Short | Poppy explainer | [poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
-| Sat Dec 5, 2026 | 12:13 PM | Instagram Reel | Poppy explainer | [poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
-| Sat Dec 5, 2026 | 4:19 PM | TikTok | Poppy explainer (optional) | [poppy-otter-outfitters#6](https://github.com/focusOtter/poppy-otter-outfitters/issues/6) | proposed |
-
-## Auth0 MCP long form
-
-Drafts: [mtliendo/anna-dog-grooming-workshop#14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14). Waiting on Michael's voiceover, remaining captures, and per-piece approval. The X thread needs the video URL. If the edit slips, see the fallback in the drafts issue. AI-content label off (real voice, no avatar).
-
-| Date | Time (CT) | Platform | Piece | Drafts | Status |
-| --- | --- | --- | --- | --- | --- |
-| Fri Dec 4, 2026 | 1:53 PM | YouTube video | Auth0 MCP long form | [anna-dog-grooming-workshop#14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14) | proposed |
-| Fri Dec 4, 2026 | 2:37 PM | X (thread) | Auth0 MCP long form | [anna-dog-grooming-workshop#14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14) | proposed |
-| Fri Dec 4, 2026 | 3:41 PM | LinkedIn | Auth0 MCP long form | [anna-dog-grooming-workshop#14](https://github.com/mtliendo/anna-dog-grooming-workshop/issues/14) | proposed |
-
-## Poppy how-to
-
-Drafts: [focusOtter/poppy-otter-outfitters#7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7). Pending approval of the final cut and exact post text and media; promote only after the tutorial is live. No avatar or cloned voice planned.
-
-| Date | Time (CT) | Platform | Piece | Drafts | Status |
-| --- | --- | --- | --- | --- | --- |
-| Sun Dec 6, 2026 | 9:38 AM | YouTube video | Poppy how-to | [poppy-otter-outfitters#7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7) | proposed |
-| Sun Dec 6, 2026 | 10:14 AM | X (thread) | Poppy how-to | [poppy-otter-outfitters#7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7) | proposed |
-| Sun Dec 6, 2026 | 11:07 AM | LinkedIn | Poppy how-to | [poppy-otter-outfitters#7](https://github.com/focusOtter/poppy-otter-outfitters/issues/7) | proposed |
-
-## Simple CIBA Example clips
-
-Drafts and media: [mtliendo/demo-playground#25](https://github.com/mtliendo/demo-playground/issues/25). AI-content label on for every cut (see the drafts issue). Otter Ops shares this week in afternoon slots on Tue and Wed, and Fri morning.
-
-| Date | Time (CT) | Platform | Piece | Drafts | Status |
-| --- | --- | --- | --- | --- | --- |
-| Mon Dec 7, 2026 | 8:43 AM | LinkedIn | Walkthrough | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Mon Dec 7, 2026 | 9:17 AM | X (thread) | Walkthrough | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Mon Dec 7, 2026 | 11:23 AM | YouTube video | Walkthrough | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Tue Dec 8, 2026 | 9:13 AM | X | Clip 1: Approval boundary | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Tue Dec 8, 2026 | 11:27 AM | YouTube Short | Clip 1: Approval boundary | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Tue Dec 8, 2026 | 12:07 PM | Instagram Reel | Clip 1: Approval boundary | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Tue Dec 8, 2026 | 12:37 PM | Facebook Reel | Clip 1: Approval boundary | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Wed Dec 9, 2026 | 9:19 AM | X | Clip 2: Decline writes nothing | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Wed Dec 9, 2026 | 11:21 AM | YouTube Short | Clip 2: Decline writes nothing | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Wed Dec 9, 2026 | 12:11 PM | Instagram Reel | Clip 2: Decline writes nothing | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Wed Dec 9, 2026 | 12:41 PM | Facebook Reel | Clip 2: Decline writes nothing | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Thu Dec 10, 2026 | 9:11 AM | X | Clip 3: Run it yourself | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Thu Dec 10, 2026 | 11:29 AM | YouTube Short | Clip 3: Run it yourself | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Thu Dec 10, 2026 | 12:03 PM | Instagram Reel | Clip 3: Run it yourself | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-| Thu Dec 10, 2026 | 12:33 PM | Facebook Reel | Clip 3: Run it yourself | [#25](https://github.com/mtliendo/demo-playground/issues/25) | proposed |
-
-LinkedIn gets the walkthrough only. TikTok is skipped for now.
-
-## Orbit clips
-
-Drafts and media: [mtliendo/demo-playground#26](https://github.com/mtliendo/demo-playground/issues/26). AI-content label on for every cut (see the drafts issue). The cuts are still in QA and not yet approved; the proposed slots slide a week if the cuts are not approved by Fri Dec 11.
-
-| Date | Time (CT) | Platform | Piece | Drafts | Status |
-| --- | --- | --- | --- | --- | --- |
-| Mon Dec 14, 2026 | 8:43 AM | LinkedIn | Walkthrough | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Mon Dec 14, 2026 | 9:17 AM | X (thread) | Walkthrough | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Mon Dec 14, 2026 | 11:23 AM | YouTube video | Walkthrough | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Tue Dec 15, 2026 | 9:13 AM | X | Clip 1: Connect before Calendar | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Tue Dec 15, 2026 | 11:27 AM | YouTube Short | Clip 1: Connect before Calendar | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Tue Dec 15, 2026 | 12:07 PM | Instagram Reel | Clip 1: Connect before Calendar | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Tue Dec 15, 2026 | 12:37 PM | Facebook Reel | Clip 1: Connect before Calendar | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Wed Dec 16, 2026 | 9:19 AM | X | Clip 2: Drafts, not sent | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Wed Dec 16, 2026 | 11:21 AM | YouTube Short | Clip 2: Drafts, not sent | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Wed Dec 16, 2026 | 12:11 PM | Instagram Reel | Clip 2: Drafts, not sent | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Wed Dec 16, 2026 | 12:41 PM | Facebook Reel | Clip 2: Drafts, not sent | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Thu Dec 17, 2026 | 9:11 AM | X | Clip 3: Run it yourself | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Thu Dec 17, 2026 | 11:29 AM | YouTube Short | Clip 3: Run it yourself | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Thu Dec 17, 2026 | 12:03 PM | Instagram Reel | Clip 3: Run it yourself | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-| Thu Dec 17, 2026 | 12:33 PM | Facebook Reel | Clip 3: Run it yourself | [#26](https://github.com/mtliendo/demo-playground/issues/26) | proposed |
-
-LinkedIn gets the walkthrough only. TikTok is skipped for now.
-
-## Hero Shield clips
-
-Drafts and media: [mtliendo/demo-playground#27](https://github.com/mtliendo/demo-playground/issues/27). No edited cuts exist yet. These slots skip the holiday weeks and assume the Calendar shots and cuts are approved by Fri Jan 1.
-
-| Date | Time (CT) | Platform | Piece | Drafts | Status |
-| --- | --- | --- | --- | --- | --- |
-| Mon Jan 4, 2027 | 8:43 AM | LinkedIn | Walkthrough | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Mon Jan 4, 2027 | 9:17 AM | X (thread) | Walkthrough | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Mon Jan 4, 2027 | 11:23 AM | YouTube video | Walkthrough | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Tue Jan 5, 2027 | 9:13 AM | X | Clip 1: Hulk claim to calendar | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Tue Jan 5, 2027 | 11:27 AM | YouTube Short | Clip 1: Hulk claim to calendar | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Tue Jan 5, 2027 | 12:07 PM | Instagram Reel | Clip 1: Hulk claim to calendar | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Tue Jan 5, 2027 | 12:37 PM | Facebook Reel | Clip 1: Hulk claim to calendar | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Wed Jan 6, 2027 | 9:19 AM | X | Clip 2: Cancelling needs your yes | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Wed Jan 6, 2027 | 11:21 AM | YouTube Short | Clip 2: Cancelling needs your yes | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Wed Jan 6, 2027 | 12:11 PM | Instagram Reel | Clip 2: Cancelling needs your yes | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Wed Jan 6, 2027 | 12:41 PM | Facebook Reel | Clip 2: Cancelling needs your yes | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Thu Jan 7, 2027 | 9:11 AM | X | Clip 3: Run it yourself | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Thu Jan 7, 2027 | 11:29 AM | YouTube Short | Clip 3: Run it yourself | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Thu Jan 7, 2027 | 12:03 PM | Instagram Reel | Clip 3: Run it yourself | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-| Thu Jan 7, 2027 | 12:33 PM | Facebook Reel | Clip 3: Run it yourself | [#27](https://github.com/mtliendo/demo-playground/issues/27) | proposed |
-
-LinkedIn gets the walkthrough only. TikTok is skipped for now.
-
-## API Gateway article posts
-
-Article: [Protecting an API Gateway REST API with Auth0 (and Otters)](https://focusotter.com/articles/api-gateway-rest-jwt-authorizers). Drafts: [mtliendo/focusotter-blog-2025#16](https://github.com/mtliendo/focusotter-blog-2025/issues/16).
-
-| Date | Time (CT) | Platform | Piece | Drafts | Status |
-| --- | --- | --- | --- | --- | --- |
-| none | none | X, LinkedIn | API Gateway article posts (X thread, LinkedIn post) | [focusotter-blog-2025#16](https://github.com/mtliendo/focusotter-blog-2025/issues/16) | held |
-
-Michael put these on hold. The earlier proposed slot (Tue Dec 1, 9:17 AM) has passed; a new slot gets proposed when he lifts the hold. If they come off hold, they could lead and the Otter Ops clips follow.
+The follow-up queue has no dates yet. Review all cuts, then propose dates for the remaining approved assets rather than stacking more releases into this opening week.
