@@ -152,6 +152,7 @@ Article: [Protecting an API Gateway REST API with Auth0 (and Otters)](https://fo
 
 | Date | Time (CT) | Platform | Piece | Drafts | Status |
 | --- | --- | --- | --- | --- | --- |
-| none | none | X, LinkedIn | API Gateway article posts (X thread, LinkedIn post) | [focusotter-blog-2025#16](https://github.com/mtliendo/focusotter-blog-2025/issues/16) | held |
+| Thu Dec 3, 2026 | 1:37 PM | LinkedIn | API Gateway article post | [focusotter-blog-2025#16](https://github.com/mtliendo/focusotter-blog-2025/issues/16) | proposed |
+| Thu Dec 3, 2026 | 3:17 PM | X (5-post thread) | API Gateway article thread | [focusotter-blog-2025#16](https://github.com/mtliendo/focusotter-blog-2025/issues/16) | proposed |
 
-Michael put these on hold. The earlier proposed slot (Tue Dec 1, 9:17 AM) has passed; a new slot gets proposed when he lifts the hold. If they come off hold, they could lead and the Otter Ops clips follow.
+The article is live, so the hold is lifted; both posts still need Michael's approval. Fallbacks if not approved in time: LinkedIn Mon Dec 7, 10:13 AM; X Sat Dec 5, 2:43 PM.
