@@ -34,13 +34,13 @@ LinkedIn gets clip 1 only; clips 2 and 3 can go there later. TikTok is skipped f
 
 ## API Gateway short
 
-Drafts: [mtliendo/focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24). The final cut needs Michael's voiceover; the script, captions, and slots need his approval. AI-content label off (real voice, no avatar).
+Drafts: [mtliendo/focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24). Posting starts the week of Dec 7, pending Michael's approval of each piece and slot. The first pass uses Michael's AI voice clone without an avatar; the AI-content label is on for all three platforms.
 
 | Date | Time (CT) | Platform | Piece | Drafts | Status |
 | --- | --- | --- | --- | --- | --- |
-| Thu Dec 3, 2026 | 11:43 AM | YouTube Short | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
-| Thu Dec 3, 2026 | 6:12 PM | Instagram Reel | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
-| Fri Dec 4, 2026 | 12:27 PM | TikTok | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
+| Tue Dec 8, 2026 | 2:43 PM | YouTube Short | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
+| Tue Dec 8, 2026 | 6:12 PM | Instagram Reel | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
+| Wed Dec 9, 2026 | 4:27 PM | TikTok | API Gateway short | [focusotter-blog-2025#24](https://github.com/mtliendo/focusotter-blog-2025/issues/24) | proposed |
 
 ## Poppy explainer
 
@@ -152,7 +152,7 @@ Article: [Protecting an API Gateway REST API with Auth0 (and Otters)](https://fo
 
 | Date | Time (CT) | Platform | Piece | Drafts | Status |
 | --- | --- | --- | --- | --- | --- |
-| Thu Dec 3, 2026 | 1:37 PM | LinkedIn | API Gateway article post | [focusotter-blog-2025#16](https://github.com/mtliendo/focusotter-blog-2025/issues/16) | proposed |
-| Thu Dec 3, 2026 | 3:17 PM | X (5-post thread) | API Gateway article thread | [focusotter-blog-2025#16](https://github.com/mtliendo/focusotter-blog-2025/issues/16) | proposed |
+| Mon Dec 7, 2026 | 1:37 PM | LinkedIn | API Gateway article post | [focusotter-blog-2025#16](https://github.com/mtliendo/focusotter-blog-2025/issues/16) | proposed |
+| Mon Dec 7, 2026 | 3:17 PM | X (5-post thread) | API Gateway article thread | [focusotter-blog-2025#16](https://github.com/mtliendo/focusotter-blog-2025/issues/16) | proposed |
 
-The article is live, so the hold is lifted; both posts still need Michael's approval. Fallbacks if not approved in time: LinkedIn Mon Dec 7, 10:13 AM; X Sat Dec 5, 2:43 PM.
+The article is live, so the hold is lifted. Posting starts the week of Dec 7, pending Michael's approval of each piece and slot.
