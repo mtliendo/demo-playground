@@ -31,12 +31,15 @@ export function PendingReply({
   question,
   brief,
   links,
+  readingPaths,
 }: {
   question: string;
   brief: Brief;
   links: Resources;
+  readingPaths?: string[];
 }) {
-  const matches = sourcePaths(question, brief, Object.keys(links)).slice(0, 2);
+  const active = readingPaths?.filter((path) => Object.hasOwn(links, path)) ?? [];
+  const matches = active.length ? active : sourcePaths(question, brief, Object.keys(links)).slice(0, 2);
   return (
     <div className="reply-pending">
       <div className="reply-progress">
@@ -66,7 +69,7 @@ const views = {
   command: { icon: "demos", metric: "copy_install" },
 } as const;
 
-function ResponseCard({ block }: { block: ReplyBlock }) {
+function ResponseCard({ block, streaming }: { block: ReplyBlock; streaming?: boolean }) {
   const { kind, title, items } = block;
   const view = views[kind];
   const text = blockText(block);
@@ -75,7 +78,7 @@ function ResponseCard({ block }: { block: ReplyBlock }) {
       <div className="response-heading">
         <Icon name={view.icon} size={19} />
         <h3>{title}</h3>
-        <Copy label="Copy" metric={view.metric} value={text} />
+        {!streaming && <Copy label="Copy" metric={view.metric} value={text} />}
       </div>
       {kind === "draft" ? (
         <div className="response-letter">{text}</div>
@@ -121,11 +124,13 @@ export function Reply({
   paths,
   links,
   block,
+  streaming,
 }: {
   answer: string;
   paths: string[];
   links: Resources;
   block?: ReplyBlock | null;
+  streaming?: boolean;
 }) {
   const remaining = new Set(paths.filter((path) => Object.hasOwn(links, path)));
   const parts = [];
@@ -162,12 +167,12 @@ export function Reply({
           </Markdown>
         </div>
       ) : (
-        <p className="answer">
+        <p className={streaming && !block ? "answer reply-streaming" : "answer"}>
           {parts}
           {rest}
         </p>
       )}
-      {block && <ResponseCard block={block} />}
+      {block && <ResponseCard block={block} streaming={streaming} />}
       {remaining.size > 0 && (
         <div className="answer-links">
           {Array.from(remaining, (path) => (

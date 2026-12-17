@@ -180,6 +180,25 @@
   white-space: pre-wrap;
   color: var(--ink);
 }
+.reply .reply-streaming::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 3px;
+  vertical-align: -0.15em;
+  background: #74419a;
+  border-radius: 1px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reply .reply-streaming::after {
+    animation: caret-pulse 1s ease-in-out infinite;
+  }
+  @keyframes caret-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.2; }
+  }
+}
 .reply-prose :is(ul, ol) {
   margin: 12px 0;
   padding-left: 1.4em;

@@ -16,6 +16,7 @@ import {
   timeline,
   updateExtras,
 } from "../lib/plan.ts";
+import { extractReplyPreview, parseNdjsonChunk } from "../lib/jessicai-stream.ts";
 
 test("the planner preloads matching pages and keeps unrelated city samples out of agendas", () => {
   const paths = [
@@ -164,4 +165,47 @@ test("the shipped JessicAI model keeps the named facial expressions after compre
     }
   }
   assert.ok(expressions.has("Smile") && expressions.has("Blink"));
+});
+
+test("streaming reply preview decodes partial answers and non-command blocks safely", () => {
+  assert.deepEqual(extractReplyPreview('{"ans'), { answer: "", block: null });
+  assert.deepEqual(extractReplyPreview('{"answer":"Start with the Dev Night'), {
+    answer: "Start with the Dev Night",
+    block: null,
+  });
+  // Incomplete trailing escapes are held back until complete.
+  assert.deepEqual(extractReplyPreview('{"answer":"It\\u20'), { answer: "It", block: null });
+  assert.deepEqual(extractReplyPreview('{"answer":"It\\u2019s \\"ready\\"\\nLine 2'), {
+    answer: 'It’s "ready"\nLine 2',
+    block: null,
+  });
+  // Streamable blocks preview incrementally; command blocks are held until validated.
+  const partialAgenda =
+    '{"answer":"Here is a 2-hour agenda.","block":{"kind":"agenda","title":"Run of show","items":[{"label":"6:00 pm","detail":"Doors open"},{"label":"6:30 pm","detail":"Welcome';
+  assert.deepEqual(extractReplyPreview(partialAgenda), {
+    answer: "Here is a 2-hour agenda.",
+    block: {
+      kind: "agenda",
+      title: "Run of show",
+      items: [
+        { label: "6:00 pm", detail: "Doors open" },
+        { label: "6:30 pm", detail: "Welcome" },
+      ],
+    },
+  });
+  const commandReply =
+    '{"answer":"Run this command.","block":{"kind":"command","title":"Install","items":[{"label":"","detail":"npx skills add foo"}]}}';
+  assert.deepEqual(extractReplyPreview(commandReply), {
+    answer: "Run this command.",
+    block: null,
+  });
+});
+
+test("NDJSON chunk parser preserves incomplete trailing lines across chunks", () => {
+  const first = parseNdjsonChunk('{"type":"reading","paths":["/playbooks/dev-night"]}\n{"type":"pre');
+  assert.deepEqual(first.events, [{ type: "reading", paths: ["/playbooks/dev-night"] }]);
+  assert.equal(first.rest, '{"type":"pre');
+  const second = parseNdjsonChunk(first.rest + 'view","answer":"Hi","block":null}\n');
+  assert.deepEqual(second.events, [{ type: "preview", answer: "Hi", block: null }]);
+  assert.equal(second.rest, "");
 });

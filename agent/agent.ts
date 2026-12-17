@@ -6,10 +6,10 @@ export default defineAgent({
     model: gateway(process.env.JESSICAI_MODEL || "anthropic/claude-sonnet-5.5"),
     middleware: {
       specificationVersion: "v4",
-      // Structured Eve turns deliver via a tool. Free text here costs a retry
+      // Structured Eve turns deliver via the reply tool. Free text here costs a retry
       // and is never displayed. Keep both lookup and reply tools available.
       async transformParams({ params }) {
-        if (!params.tools?.some((tool) => tool.name === "eve__reply")) return params;
+        if (!params.tools?.some((tool) => tool.name === "reply")) return params;
         if (params.toolChoice && params.toolChoice.type !== "auto") return params;
         return { ...params, toolChoice: { type: "required" } };
       },

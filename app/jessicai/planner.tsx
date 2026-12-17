@@ -21,6 +21,7 @@ import {
   type Turn,
 } from "@/lib/plan";
 import { record } from "@/lib/usage";
+import { parseNdjsonChunk, type JessicaiFinal, type ReplyPreview } from "@/lib/jessicai-stream";
 
 type Conversation = { turns: Turn[]; brief: Brief; session?: string; extra: Task[]; done: string[] };
 const initial: Conversation = { turns: [], brief: blank, extra: [], done: [] };
@@ -44,6 +45,8 @@ export function Planner({
   const { turns, brief, done, extra } = conversation;
   const [input, type] = useState("");
   const [pending, setPending] = useState("");
+  const [preview, setPreview] = useState<ReplyPreview | null>(null);
+  const [readingPaths, setReadingPaths] = useState<string[]>([]);
   const [error, setError] = useState("");
   const [storageError, setStorageError] = useState(false);
   const [today, setToday] = useState("");
@@ -68,6 +71,8 @@ export function Planner({
     if (!question || pending) return;
     type("");
     setPending(question);
+    setPreview(null);
+    setReadingPaths([]);
     setError("");
     void record("ask_planner", "/jessicai");
     try {
@@ -83,7 +88,29 @@ export function Planner({
         referrerPolicy: "no-referrer",
       });
       if (!res.ok) throw Error();
-      const response: Turn & { brief: Brief; extra: Task[]; session?: string } = await res.json();
+      let response: JessicaiFinal | null = null;
+      if (res.headers.get("content-type")?.includes("application/x-ndjson") && res.body) {
+        const reader = res.body.getReader();
+        const decoder = new TextDecoder();
+        let buffer = "";
+        while (true) {
+          const { done: finished, value } = await reader.read();
+          if (value) buffer += decoder.decode(value, { stream: true });
+          if (finished) buffer += decoder.decode();
+          const { events, rest } = parseNdjsonChunk(finished ? buffer + "\n" : buffer);
+          buffer = rest;
+          for (const event of events) {
+            if (event.type === "reading") setReadingPaths(event.paths);
+            else if (event.type === "preview") setPreview({ answer: event.answer, block: event.block });
+            else if (event.type === "reset") setPreview(null);
+            else if (event.type === "done") response = event;
+          }
+          if (finished) break;
+        }
+      } else {
+        response = (await res.json()) as JessicaiFinal;
+      }
+      if (!response) throw Error();
       const { answer, mode, paths, planning, notice, block } = response;
       const changed = previous.brief.format !== response.brief.format;
       update({
@@ -104,6 +131,8 @@ export function Planner({
       type(question);
     } finally {
       setPending("");
+      setPreview(null);
+      setReadingPaths([]);
     }
   }
   useEffect(() => {
@@ -230,13 +259,19 @@ export function Planner({
       <div className="host" data-prop="jessicai">
         <Prop name="jessicai" reply={turns.length} />
         <h1>JessicAI</h1>
-        <span>{pending || !latest ? "Event planner" : latest.mode === "Eve" ? "Eve" : "Playbook mode"}</span>
+        <span>
+          {pending ? (preview ? "Eve" : "Event planner") : !latest ? "Event planner" : latest.mode === "Eve" ? "Eve" : "Playbook mode"}
+        </span>
       </div>
       <section className="reply" aria-label="Latest reply" aria-live="polite">
         {!pending && latest?.notice && <small>{latest.notice}</small>}
         {!pending && heading && <h2>{heading}</h2>}
         {pending ? (
-          <PendingReply question={pending} brief={brief} links={links} />
+          preview ? (
+            <Reply answer={preview.answer} paths={[]} links={links} block={preview.block} streaming />
+          ) : (
+            <PendingReply question={pending} brief={brief} links={links} readingPaths={readingPaths} />
+          )
         ) : (
           <Reply answer={answer} paths={paths} links={links} block={latest?.block} />
         )}
