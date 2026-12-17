@@ -3,7 +3,7 @@ import { gateway, wrapLanguageModel } from "ai";
 
 export default defineAgent({
   model: wrapLanguageModel({
-    model: gateway(process.env.JESSICAI_MODEL || "openai/gpt-6-luna"),
+    model: gateway(process.env.JESSICAI_MODEL || "anthropic/claude-sonnet-5.5"),
     middleware: {
       specificationVersion: "v4",
       // Structured Eve turns deliver via a tool. Free text here costs a retry
@@ -15,8 +15,8 @@ export default defineAgent({
       },
     },
   }),
-  modelContextWindowTokens: Number(process.env.JESSICAI_CONTEXT_TOKENS || 1_050_000),
-  reasoning: "none",
+  modelContextWindowTokens: Number(process.env.JESSICAI_CONTEXT_TOKENS || 1_000_000),
+  reasoning: "low",
   defaultTools: false,
   limits: {
     sessionTimeoutMs: 2 * 60 * 60 * 1000,
