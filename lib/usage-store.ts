@@ -29,8 +29,15 @@ export const pages = new Map(
 );
 
 const dir = join(process.cwd(), ".toolbox");
-const endpoint = process.env.UPSTASH_REDIS_REST_URL;
-const key = process.env.UPSTASH_REDIS_REST_TOKEN;
+const [endpoint, key] =
+  process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN
+    ? [process.env.UPSTASH_REDIS_REST_URL, process.env.UPSTASH_REDIS_REST_TOKEN]
+    : process.env.KV_REST_API_URL && process.env.KV_REST_API_TOKEN
+      ? [process.env.KV_REST_API_URL, process.env.KV_REST_API_TOKEN]
+      : [
+          process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL,
+          process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN,
+        ];
 const day = (offset = 0) => new Date(Date.now() - offset * 86400000).toISOString().slice(0, 10);
 const redisKey = (date: string) => "roadshow:" + (process.env.VERCEL_ENV || "local") + ":" + date;
 export function sameOrigin(request: Request) {
