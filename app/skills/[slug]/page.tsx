@@ -6,11 +6,19 @@ import { TrackedLink } from "@/components/tracked-link";
 import { List, Start, type Part } from "@/components/roadshow/detail";
 import { Installer } from "@/components/roadshow/interactions";
 import { Icon } from "@/components/roadshow/icon";
+import { pageMetadata } from "@/lib/metadata";
 type Props = PageProps<"/skills/[slug]">;
 export const generateStaticParams = () => getSkills().map(({ slug }) => ({ slug }));
 export async function generateMetadata({ params }: Props) {
-  const item = getSkill((await params).slug);
-  return { title: item?.title, description: item?.oneLiner };
+  const { slug } = await params;
+  const item = getSkill(slug);
+  if (!item) return {};
+  return pageMetadata({
+    title: item.title,
+    description: item.oneLiner,
+    path: "/skills/" + slug,
+    type: "article",
+  });
 }
 export default async function Page({ params }: Props) {
   const { slug } = await params;

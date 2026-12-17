@@ -4,6 +4,8 @@ import { Case } from "@/components/roadshow/motion";
 import { Ask } from "@/components/roadshow/ask";
 import { EventGrid, Rows } from "@/components/roadshow/catalog";
 import { entries, events } from "@/lib/roadshow";
+import { pageMetadata } from "@/lib/metadata";
+export const metadata = pageMetadata({ path: "/" });
 export default function Home() {
   return (
     <>

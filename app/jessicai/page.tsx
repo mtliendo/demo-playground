@@ -4,8 +4,13 @@ import { entries } from "@/lib/roadshow";
 import { formats } from "@/lib/advice";
 import { getCities } from "@/lib/directory";
 import { formatInfo } from "@/lib/formats";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata = { title: "JessicAI · Event planner" };
+export const metadata = pageMetadata({
+  title: "JessicAI · Event planner",
+  description: "Plan a developer meetup, workshop, or conference event with timelines, agendas, budgets, and Auth0 demos.",
+  path: "/jessicai",
+});
 export default function Page() {
   const options = formats();
   const links: Resources = {

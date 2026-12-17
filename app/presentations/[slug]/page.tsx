@@ -6,11 +6,20 @@ import { Fragment } from "react";
 import { Rehearse } from "@/components/roadshow/interactions";
 import { Icon } from "@/components/roadshow/icon";
 import { TrackedLink } from "@/components/tracked-link";
+import { pageMetadata } from "@/lib/metadata";
 type Props = PageProps<"/presentations/[slug]">;
 export const generateStaticParams = () => getPresentations().map(({ slug }) => ({ slug }));
 export async function generateMetadata({ params }: Props) {
-  const item = getPresentation((await params).slug);
-  return { title: item?.title, description: item?.oneLiner };
+  const { slug } = await params;
+  const item = getPresentation(slug);
+  if (!item) return {};
+  return pageMetadata({
+    title: item.title,
+    description: item.oneLiner,
+    path: "/presentations/" + slug,
+    type: "article",
+    draft: item.draft,
+  });
 }
 export default async function Page({ params }: Props) {
   const { slug } = await params;

@@ -2,11 +2,20 @@ import { notFound } from "next/navigation";
 import { getPlaybook, getPlaybooks } from "@/lib/content";
 import { Detail, parts, Start } from "@/components/roadshow/detail";
 import { formatTitle, formatInfo } from "@/lib/formats";
+import { pageMetadata } from "@/lib/metadata";
 type Props = PageProps<"/playbooks/[slug]">;
 export const generateStaticParams = () => getPlaybooks().map(({ slug }) => ({ slug }));
 export async function generateMetadata({ params }: Props) {
-  const item = getPlaybook((await params).slug);
-  return { title: item?.title, description: item?.oneLiner };
+  const { slug } = await params;
+  const item = getPlaybook(slug);
+  if (!item) return {};
+  return pageMetadata({
+    title: item.title,
+    description: item.oneLiner,
+    path: "/playbooks/" + slug,
+    type: "article",
+    draft: item.draft,
+  });
 }
 export default async function Page({ params }: Props) {
   const { slug } = await params;
