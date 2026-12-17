@@ -2,7 +2,12 @@ import Link from "next/link";
 import { issueTemplateUrl } from "@/lib/site";
 import { ObjectView } from "@/components/roadshow/motion";
 import { Icon } from "@/components/roadshow/icon";
-export const metadata = { title: "Submit a resource" };
+import { pageMetadata } from "@/lib/metadata";
+export const metadata = pageMetadata({
+  title: "Submit a resource",
+  description: "Submit a demo, agent skill, or presentation to the Auth0 DevRel Toolbox.",
+  path: "/submit",
+});
 const options = [
   ["submit-demo.yml", "Demo", "Include a working repository, screenshots and setup instructions."],
   ["submit-skill.yml", "Agent skill", "Share installation steps and an example of when to use the skill."],

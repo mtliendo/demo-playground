@@ -7,10 +7,17 @@ import { Rows } from "@/components/roadshow/catalog";
 import { Icon } from "@/components/roadshow/icon";
 import { ObjectView } from "@/components/roadshow/motion";
 import { Copy, Favorite } from "@/components/roadshow/controls";
+import { pageMetadata } from "@/lib/metadata";
 export const generateStaticParams = () => getPlaybooks().map(({ slug }) => ({ slug }));
 export async function generateMetadata({ params }: PageProps<"/formats/[slug]">) {
-  const p = getPlaybook((await params).slug);
-  return { title: p?.title, description: p?.oneLiner };
+  const { slug } = await params;
+  const p = getPlaybook(slug);
+  if (!p) return {};
+  return pageMetadata({
+    title: p.title,
+    description: p.oneLiner,
+    path: "/formats/" + slug,
+  });
 }
 export default async function Format({ params }: PageProps<"/formats/[slug]">) {
   const { slug } = await params;

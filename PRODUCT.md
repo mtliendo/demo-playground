@@ -29,7 +29,7 @@ Every entry was built and run at real events by Auth0's own advocates, and each 
 
 ## Capabilities and Constraints
 
-- Next.js site, deployed on Vercel from `main`. Live at auth0-showcase.vercel.app and auth0demos.com.
+- Next.js site, deployed on Vercel from `main`. Live at devreltoolbox.com and auth0-showcase.vercel.app.
 - The repository is on Michael Liendo's personal GitHub for now and will move to an Auth0 organization later.
 - Presentation decks are internal-only; the site links to them, and viewing needs a work Google account. Everything else on the site is public.
 - `draft: true` hides an entry on the production deploy and shows it in development and previews.

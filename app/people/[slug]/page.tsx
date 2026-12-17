@@ -2,10 +2,17 @@ import { notFound } from "next/navigation";
 import { Detail, Start } from "@/components/roadshow/detail";
 import { Copy } from "@/components/roadshow/controls";
 import { getCities } from "@/lib/directory";
+import { pageMetadata } from "@/lib/metadata";
 export const generateStaticParams = () => getCities().map(({ slug }) => ({ slug }));
 export async function generateMetadata({ params }: PageProps<"/people/[slug]">) {
   const { slug } = await params;
-  return { title: getCities().find((c) => c.slug === slug)?.city };
+  const city = getCities().find((c) => c.slug === slug);
+  if (!city) return {};
+  return pageMetadata({
+    title: city.city,
+    description: [city.host, city.speaker, city.partner].join(" · "),
+    path: "/people/" + slug,
+  });
 }
 export default async function City({ params }: PageProps<"/people/[slug]">) {
   const { slug } = await params;

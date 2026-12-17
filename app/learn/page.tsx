@@ -1,7 +1,12 @@
 import Link from "next/link";
 import { Icon } from "@/components/roadshow/icon";
 import { ObjectView } from "@/components/roadshow/motion";
-export const metadata = { title: "Learn DevRel · Coming soon" };
+import { pageMetadata } from "@/lib/metadata";
+export const metadata = pageMetadata({
+  title: "Learn DevRel · Coming soon",
+  description: "Practice leading a workshop, giving a live demo, and hosting your first developer event.",
+  path: "/learn",
+});
 export default function Learn() {
   return (
     <section className="format-head directory splash">
