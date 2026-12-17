@@ -1,18 +1,39 @@
-import { CatalogPage } from "@/components/catalog-page";
-import { getCatalogItems } from "@/lib/content";
-
+import Link from "next/link";
+import { Icon } from "@/components/roadshow/icon";
+import { Case } from "@/components/roadshow/motion";
+import { Ask } from "@/components/roadshow/ask";
+import { EventGrid, Rows } from "@/components/roadshow/catalog";
+import { entries, events } from "@/lib/roadshow";
 export default function Home() {
   return (
-    <main id="main" className="mx-auto w-full max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
-      <p className="eyebrow">Auth0 Developer Advocacy</p>
-      <h1 className="h1 mt-4 max-w-3xl">Demos, skills, and presentations</h1>
-      <p className="mt-5 max-w-xl text-lg leading-8 text-ink-muted">
-        Clone it, deploy it, take it to a booth. Filter by the identity problem you are
-        teaching.
-      </p>
-      <div className="mt-14">
-        <CatalogPage items={getCatalogItems()} />
+    <>
+      <section className="hero">
+        <div className="intro">
+          <h1>
+            DevRel <br />
+            in a box
+          </h1>
+          <p>Plan a meetup, rehearse a talk, or find an Auth0 demo your audience can try.</p>
+          <div className="actions">
+            <a className="primary" href="#formats">
+              Plan an event <Icon name="down" size={18} />
+            </a>
+            <Link className="simple" href="/resources">
+              Browse resources <Icon name="arrow" size={18} />
+            </Link>
+          </div>
+        </div>
+        <Case />
+      </section>
+      <Ask />
+      <EventGrid home items={events()} />
+      <div className="section-title">
+        <h2>For your first event</h2>
+        <Link href="/resources">
+          All resources <Icon name="arrow" size={17} />
+        </Link>
       </div>
-    </main>
+      <Rows items={entries().filter((i) => ["dev-night", "party-animals"].includes(i.slug))} />
+    </>
   );
 }

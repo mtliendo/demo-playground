@@ -9,6 +9,7 @@ const nav = [
   { href: "/demos", label: "Demos" },
   { href: "/skills", label: "Skills" },
   { href: "/presentations", label: "Presentations" },
+  { href: "/playbooks", label: "Playbooks" },
 ];
 
 function Mark() {
@@ -52,7 +53,7 @@ export function SiteHeader() {
                 Auth0 DevRel
               </span>
               <span className="mt-1 text-[15px] font-medium tracking-tight whitespace-nowrap text-ink">
-                Demo Library
+                Toolbox
               </span>
             </span>
           </Link>

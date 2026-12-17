@@ -71,6 +71,7 @@ export type Skill = {
 };
 
 export type Presentation = {
+  sample: boolean;
   kind: "presentation";
   slug: string;
   title: string;
@@ -86,8 +87,30 @@ export type Presentation = {
   talkTrack: string;
 };
 
+export type PlaybookSize = "S" | "M" | "L" | "XL" | "Other";
+
+export type Playbook = {
+  kind: "playbook";
+  slug: string;
+  title: string;
+  oneLiner: string;
+  topics: Topic[];
+  draft?: boolean;
+  size: PlaybookSize;
+  headcount: string;
+  length: string;
+  cadence: string;
+  leadTime: string;
+  goal: string;
+  audience: string;
+  seeAlso: string[];
+  body: string;
+};
+
 export type CatalogItem = {
-  kind: "demo" | "skill" | "presentation";
+  keywords?: string[];
+  sample?: boolean;
+  kind: "demo" | "skill" | "presentation" | "playbook";
   slug: string;
   title: string;
   oneLiner: string;

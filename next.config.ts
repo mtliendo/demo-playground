@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
+import { withEve } from "eve/next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      { source: "/", has: [{ type: "query", key: "topic" }], destination: "/resources", permanent: false },
+    ];
+  },
   images: {
     remotePatterns: [
       {
@@ -12,4 +18,4 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+export default process.env.VERCEL ? withEve(nextConfig) : nextConfig;
