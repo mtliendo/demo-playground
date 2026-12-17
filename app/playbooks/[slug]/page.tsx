@@ -14,6 +14,7 @@ export async function generateMetadata({ params }: Props) {
     description: item.oneLiner,
     path: "/playbooks/" + slug,
     type: "article",
+    draft: item.draft,
   });
 }
 export default async function Page({ params }: Props) {

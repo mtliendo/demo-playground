@@ -14,21 +14,23 @@ export function pageMetadata({
   description = SITE.description,
   path,
   type = "website",
+  draft = false,
 }: {
   title?: string;
   description?: string;
   path: string;
   type?: "website" | "article";
+  draft?: boolean;
 }): Metadata {
   const resolvedTitle = title ? `${title} · ${SITE.name}` : SITE.name;
   return {
     ...(title ? { title } : {}),
     description,
-    alternates: { canonical: path },
+    ...(draft ? { robots: { index: false, follow: false } } : { alternates: { canonical: path } }),
     openGraph: {
       type,
       locale: "en_US",
-      url: path,
+      ...(draft ? {} : { url: path }),
       siteName: SITE.name,
       title: resolvedTitle,
       description,

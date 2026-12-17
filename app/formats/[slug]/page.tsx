@@ -17,6 +17,7 @@ export async function generateMetadata({ params }: PageProps<"/formats/[slug]">)
     title: p.title,
     description: p.oneLiner,
     path: "/formats/" + slug,
+    draft: p.draft,
   });
 }
 export default async function Format({ params }: PageProps<"/formats/[slug]">) {
